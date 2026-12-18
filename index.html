@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeto Sistema Arroz RS 14</title>
+  <meta name="description" content="Projeto Sistema Arroz RS 14 - Resiliência e Sustentabilidade (IRGA)">
+  <meta name="theme-color" content="#167a26">
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #f4f8f2; }
+    #app { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+    #carregando {
+      position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+      font-family: "Segoe UI", Arial, sans-serif; color: #115e1f; font-size: 1.1rem;
+      background: #f4f8f2; z-index: 1; transition: opacity .4s;
+    }
+  </style>
+</head>
+<body>
+  <div id="carregando">Carregando o Projeto Sistema Arroz RS 14...</div>
+  <!-- O sistema (Google Apps Script) aberto dentro da página, em tela cheia. -->
+  <iframe id="app"
+    src="https://script.google.com/macros/s/AKfycby57xv1w1t03xLTt0tiM5RA-3VFWBsfK8-aXI3--kCwqUQPyiW3A8Aw4ijp1USVxzyuQg/exec"
+    title="Projeto Sistema Arroz RS 14"
+    allow="clipboard-write; geolocation"
+    onload="var c=document.getElementById('carregando'); if(c){ c.style.opacity=0; setTimeout(function(){ c.remove(); }, 400); }">
+  </iframe>
+</body>
+</html>
